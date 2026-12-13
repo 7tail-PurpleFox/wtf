@@ -340,7 +340,7 @@ def main() -> int:
         emit(f"[INFO]Using model: {args.model}")
         emit(f"[INFO]Using thinking level: {args.thinking_level}")
         emit(f"[INFO]Using explanation level: {args.explain_level}")
-        emit(f"[INFO]Prompt: {prompt}")
+        emit(f"[INFO]Prompt:\n{prompt}")
         emit("-" * 40)
     
     if args.show_input:
