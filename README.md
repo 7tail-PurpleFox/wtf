@@ -221,6 +221,18 @@ cat error.log | wtf -s
 wtf -f script.sh -e 5 -l zh-TW -o explanation.txt
 ```
 
+**Generate a explanation file without output:**
+
+```bash
+wtf -f script.sh -e 5  -o explanation.txt --silence
+```
+
+## Command output example
+```bash
+~ $ wtf is wtf
+Wtf is an acronym for the vulgar phrase what the fuck, used in informal communication to express intense surprise, confusion, or disbelief. The single most important point is that it serves as an emotional intensifier for rhetorical questions about unexpected situations. A key caveat is that because the phrase contains profanity, it is widely considered unprofessional and should be avoided in polite or formal settings.
+```
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
