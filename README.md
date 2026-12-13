@@ -18,9 +18,9 @@ You can provide input directly through the command line, read from a text file, 
 
 ## Requirements
 
-- Python 3
+- Python >= 3.13
 - Google Gemini API Key
-- Required Python packages (see `requirements.txt` if provided)
+- [uv](https://docs.astral.sh/uv/) (optional, recommended)
 
 ## Installation
 
@@ -32,6 +32,18 @@ cd wtf
 ```
 
 ### 2. Install Dependencies
+
+**Using uv (Recommended)**
+
+The script includes PEP 723 inline metadata, allowing `uv` to automatically manage Python dependencies.
+
+```bash
+uv run --script wtf.py --help
+```
+
+**Using pip**
+
+Install the dependencies from `requirements.txt`:
 
 ```bash
 pip install -r requirements.txt
@@ -56,7 +68,9 @@ sudo mv wtf.py /usr/local/bin/wtf
 sudo chmod +x /usr/local/bin/wtf
 ```
 
-You can now use `wtf` from anywhere in your terminal.
+If you use `uv`, it will automatically manage the script's dependencies when executed.
+
+If you use `pip`, make sure the dependencies are installed in the Python environment used to execute the script.
 
 ## Usage
 
@@ -183,7 +197,7 @@ wtf is "docker compose up -d" -l zh-TW
 wtf "TCP three-way handshake" -e 3
 ```
 
-**Explain a Linux error with a specific model:**
+**Explain an error message with a specific model:**
 
 ```bash
 wtf "Connection refused" -m gemini-3.8-flash
@@ -209,8 +223,8 @@ wtf -f script.sh -e 5 -l zh-TW -o explanation.txt
 
 ## License
 
-See [LICENSE](LICENSE) for details.
- 
+This project is licensed under the [MIT License](LICENSE).
+
 ## Author
 
 **7tail-PurpleFox**
